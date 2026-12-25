@@ -67,7 +67,7 @@ while newnum==True:
     else:
         print("The number is zero.\nThe number is even.\nThe number is divisible by 3.\nThe number is divisible by 5.\nThe number is divisible by both 3 and 5.")
         print("Square: 0\nCube: 0\nDouble: 0\nHalf: 0.0")
-        print("Remainder when divided by 2: 0\nRemainder when divided by 3: 0\nRemainder when divided by 5: 0\nRemainder when divided by 10: 0")
+        print("Remainder when divided by  0\nRemainder when divided by 3: 0\nRemainder when divided by 5: 0\nRemainder when divided by 10: 0")
         print("Sum of digits : 0")
 
     addnum=input("Analyze a new number(y/n)?")
